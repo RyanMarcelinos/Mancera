@@ -60,14 +60,11 @@ Antes de começar, certifique-se de ter instalado:
    ```
 5. **Acesse o sistema**
    Abra seu navegador e acesse: `http://localhost:5000`
-## 🎮 Contas de Teste
+## 🎮 Conta de Teste
 Para testar o sistema, utilize as credenciais abaixo:
 ### Professor
 - **Email**: vitor@mancera.com
 - **Senha**: professor123
-### Aluno
-- **Email**: patricia.fernandes@email.com
-- **Senha**: aluno123
 *Use estas credenciais para explorar todas as funcionalidades do sistema.*
 ## 📂 Estrutura do Projeto
 ```
