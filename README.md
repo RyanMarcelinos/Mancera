@@ -42,7 +42,7 @@ Antes de começar, certifique-se de ter instalado:
 ### Instalação e Configuração
 1. **Clone o repositório**
    ```bash
-   git clone https://github.com/seu-usuario/mancera-eduplatform.git
+   git clone https://github.com/RyanMarcelinos/Mancera.git
    cd mancera-eduplatform
    ```
 2. **Configure o ambiente virtual**
@@ -54,15 +54,11 @@ Antes de começar, certifique-se de ter instalado:
    ```bash
    pip install -r requirements.txt
    ```
-4. **Configure o banco de dados com dados de exemplo**
-   ```bash
-   python mega_seed.py
-   ```
-5. **Execute a aplicação**
+4. **Execute a aplicação**
    ```bash
    python app.py
    ```
-6. **Acesse o sistema**
+5. **Acesse o sistema**
    Abra seu navegador e acesse: `http://localhost:5000`
 ## 🎮 Contas de Teste
 Para testar o sistema, utilize as credenciais abaixo:
@@ -132,34 +128,10 @@ As notas são normalizadas para porcentagem (0-100%) para cálculo de médias e 
 - Validação de dados no backend
 - Sessões seguras com Flask-Login
 ## 🔧 Comandos Úteis
-### Resetar Banco de Dados
-```bash
-python mega_seed.py
-```
 ### Executar em Modo Debug
 ```bash
 flask run --debug
 ```
-### Criar Apenas Estrutura (Banco Vazio)
-```python
-from app import app, db
-with app.app_context():
-    db.drop_all()
-    db.create_all()
-```
-## 📈 Estatísticas do Seed
-O script `mega_seed.py` popula o banco com:
-| Entidade | Quantidade |
-|----------|------------|
-| Professor | 1 |
-| Alunos | 35 (18 ativos, 17 inativos) |
-| Vídeos | 40 (com links reais do YouTube) |
-| Materiais | 25 |
-| Tarefas | 23 (10 redações, 13 exercícios) |
-| Submissões | 298 (202 corrigidas, 96 pendentes) |
-| Comentários | 339 |
-| Mensagens | 82 |
-| Notificações | 249 |
 ## 🤝 Contribuição
 Contribuições são sempre bem-vindas! Para contribuir:
 1. Faça um fork do projeto
@@ -187,5 +159,5 @@ Para suporte técnico ou dúvidas sobre o projeto:
 <div align="center">
 **📚 Mancera EduPlatform - Educação de qualidade ao seu alcance! 📚**
 *Desenvolvido com dedicacao para transformar a educacao*
-[Star no GitHub](https://github.com/RyanMarcelinos) | [Reportar Bug](https://github.com/RyanMarcelinos/mancera-eduplatform/issues) | [Solicitar Feature](https://github.com/RyanMarcelinos/mancera-eduplatform/issues)
+[Star no GitHub](https://github.com/RyanMarcelinos) | [Reportar Bug](https://github.com/RyanMarcelinos/mancera/issues) | [Solicitar Feature](https://github.com/RyanMarcelinos/mancera/issues)
 </div>
